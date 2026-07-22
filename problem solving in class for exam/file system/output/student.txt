@@ -1,0 +1,2 @@
+This is the student database
+You will find all the databases in here for accommodation
