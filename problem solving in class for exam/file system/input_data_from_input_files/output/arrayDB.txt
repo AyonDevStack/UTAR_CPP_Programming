@@ -1,3 +1,0 @@
-ID : 1234
-Name : auom
-Department : IT

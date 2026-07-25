@@ -11,18 +11,7 @@ using namespace std;
 
 //=========================================================
 
-struct Database
-
-{
-
-    int ID;
-
-    string name;
-
-    string department;
-
-};
-
+#include "Student.h"
 
 
 //=========================================================
@@ -284,11 +273,12 @@ int main()
 
 
             1. Add your Details
-
             2. Show your Details
-
-            3. Exit
-
+            3. Search Your Details
+            4. Update Your Details
+            5. Delete Your Details
+            6. Exit
+                    
 
 
 )";
@@ -513,6 +503,66 @@ int main()
 
 
 
+ //  search Option to find the data
+
+
+    else if (choice == "3")
+    {
+
+        int searchID;
+        cout << " Add your ID : " << endl;
+        cin >> searchID;
+
+
+
+        bool found = false;
+
+
+        for (int i = 0; i < student.size(); i++)
+        {
+           if(student[i].ID == searchID)
+           {
+                  cout << "Found!" << endl;
+
+            cout << "ID : " << student[i].ID << endl;
+            cout << "Name : " << student[i].name << endl;
+            cout << "Department : " << student[i].department << endl;
+
+            found = true;
+            break;
+           }
+ 
+  
+        }
+        
+ 
+    if(found == false)
+    {
+        cout << "Student not found." << endl;
+    }
+      
+
+    }
+
+
+
+else if(choice == "4")
+{
+
+    updateStudent(student);
+
+}
+
+
+
+else if(choice == "5")
+{
+
+    deleteStudent(student);
+
+}
+
+
     //=====================================================
 
     // EXIT
@@ -521,7 +571,7 @@ int main()
 
 
 
-    else if (choice == "3")
+    else if (choice == "6")
 
     {
 
